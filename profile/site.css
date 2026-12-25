@@ -23,6 +23,12 @@ button:hover{background:#edf5ff}
 h2{font-size:32px}
 main p{margin:17px 0 0}
 section{border-top:1px solid var(--rule);margin-top:33px;padding-top:29px}
+.news ul{margin:16px 0 0;padding:0;list-style:none;font-size:16px}
+.news li{display:grid;grid-template-columns:108px 1fr;gap:12px;align-items:baseline;padding:10px 0}
+.news li+li{border-top:1px solid var(--rule)}
+.news time{color:#506681;font-size:14px;font-variant-numeric:tabular-nums}
+.news+section{margin-top:20px}
+@media(max-width:600px){.news li{grid-template-columns:1fr;gap:2px}}
 article{display:grid;grid-template-columns:26% 1fr;align-items:start;gap:24px;margin-top:25px}
 article img{width:100%;border-radius:12px}
 .venue{gap:13px;color:var(--blue);font-size:14px;font-weight:700;letter-spacing:.03em}
